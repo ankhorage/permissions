@@ -1,5 +1,16 @@
 # @ankhorage/permissions
 
+## 0.3.27
+
+### Patch Changes
+
+- 3220cab: Update dependencies: `@ankhorage/contracts`.
+- d730f70: Update dependencies: `@ankhorage/contracts`.
+- 0bd78f8: Update dependencies: `@ankhorage/contracts`.
+- b2902f1: Update dependencies: `@ankhorage/contracts`.
+- beb2530: Update dependencies: `@ankhorage/contracts`.
+- c43f443: Update dependencies: `@ankhorage/contracts`, `@ankhorage/devtools`, `@types/bun`, `bun`.
+
 ## 0.3.26
 
 ### Patch Changes
