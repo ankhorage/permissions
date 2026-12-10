@@ -35,7 +35,7 @@
     "web"
   ],
   "dependencies": {
-    "@ankhorage/ankh": "^0.13.7",
+    "@ankhorage/ankh": "^0.13.8",
     "@ankhorage/contracts": "^28.5.0"
   },
   "peerDependencies": {
