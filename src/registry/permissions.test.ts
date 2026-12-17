@@ -1,13 +1,13 @@
 import { describe, expect, test } from 'bun:test';
 
-import packageJson from '../../package.json';
+import packageJson from '../../package.json' with { type: 'json' };
 import {
   getPermissionDefinition,
   isPermission,
   Permission,
   PERMISSION_REGISTRY,
   PERMISSIONS,
-} from './permissions';
+} from './permissions.js';
 
 describe('permission registry', () => {
   test('contains the initial stable permissions', () => {

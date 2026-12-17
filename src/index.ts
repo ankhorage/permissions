@@ -1,13 +1,13 @@
-export type { PermissionClient } from './client/types';
-export type { PermissionManager } from './manager/createPermissionManager';
-export { createPermissionManager } from './manager/createPermissionManager';
+export type { PermissionClient } from './client/types.js';
+export type { PermissionManager } from './manager/createPermissionManager.js';
+export { createPermissionManager } from './manager/createPermissionManager.js';
 export type {
   PermissionHookResult,
   PermissionsProviderProps,
   UsePermissionOptions,
-} from './react/index';
-export { PermissionsProvider, usePermission, usePermissions } from './react/index';
-export type { PermissionDefinition, PermissionEnvironment } from './registry/permissions';
+} from './react/index.js';
+export { PermissionsProvider, usePermission, usePermissions } from './react/index.js';
+export type { PermissionDefinition, PermissionEnvironment } from './registry/permissions.js';
 export {
   assertKnownPermission,
   getPermissionDefinition,
@@ -15,17 +15,17 @@ export {
   Permission,
   PERMISSION_REGISTRY,
   PERMISSIONS,
-} from './registry/permissions';
-export type { PermissionState, PermissionStatus } from './state/permissionState';
+} from './registry/permissions.js';
+export type { PermissionState, PermissionStatus } from './state/permissionState.js';
 export {
   createPermissionState,
   isPermissionStatus,
   normalizePermissionState,
   PERMISSION_STATUSES,
-} from './state/permissionState';
+} from './state/permissionState.js';
 export type {
   FakePermissionClient,
   FakePermissionClientOptions,
   FakePermissionStateSeed,
-} from './testing/index';
-export { createFakePermissionClient } from './testing/index';
+} from './testing/index.js';
+export { createFakePermissionClient } from './testing/index.js';

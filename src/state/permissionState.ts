@@ -1,4 +1,4 @@
-import type { Permission } from '../registry/permissions';
+import type { Permission } from '../registry/permissions.js';
 
 /***
  * Normalized permission statuses shared by adapters and UI code.

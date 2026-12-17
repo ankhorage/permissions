@@ -1,12 +1,12 @@
-import type { Permission } from '../../registry/permissions';
-import type { PermissionState } from '../../state/permissionState';
-import type { ExpoPermissionAdapter } from '../../types/expo';
+import type { Permission } from '../../registry/permissions.js';
+import type { PermissionState } from '../../state/permissionState.js';
+import type { ExpoPermissionAdapter } from '../../types/expo.js';
 import {
   createExpoPermissionState,
   createExpoUnavailableState,
   type ExpoPermissionMethod,
   findExpoPermissionMethod,
-} from './permissionResponse';
+} from './permissionResponse.js';
 
 const AUDIO_PERMISSION_CONTAINER_NAMES = ['AudioModule', 'Audio'] as const;
 

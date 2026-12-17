@@ -1,7 +1,7 @@
 import { beforeEach, expect, test } from 'bun:test';
 
-import { Permission, PERMISSIONS } from '../registry/permissions';
-import { createPermissionClient } from './client';
+import { Permission, PERMISSIONS } from '../registry/permissions.js';
+import { createPermissionClient } from './client.js';
 import {
   audioMock,
   cameraMock,
@@ -10,7 +10,7 @@ import {
   notificationsMock,
   permissionResponse,
   resetExpoMocks,
-} from './client.testSupport';
+} from './client.testSupport.js';
 
 beforeEach(resetExpoMocks);
 

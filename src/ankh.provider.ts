@@ -2,9 +2,9 @@ import type { AnkhRuntimeCommandProvider } from '@ankhorage/ankh';
 import type { Capability } from '@ankhorage/contracts/capability';
 import type { AnkhCommandDescriptor } from '@ankhorage/contracts/cli';
 
-import packageJson from '../package.json';
-import { CAPABILITIES } from './capabilities/index';
-import { PERMISSIONS } from './registry/permissions';
+import packageJson from '../package.json' with { type: 'json' };
+import { CAPABILITIES } from './capabilities/index.js';
+import { PERMISSIONS } from './registry/permissions.js';
 
 const PERMISSIONS_PACKAGE_NAME = '@ankhorage/permissions';
 const PERMISSIONS_COMMAND_CATEGORY = 'permissions';

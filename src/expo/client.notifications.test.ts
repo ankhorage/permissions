@@ -1,7 +1,7 @@
 import { beforeEach, expect, test } from 'bun:test';
 
-import { Permission } from '../registry/permissions';
-import { createPermissionClient } from './client';
+import { Permission } from '../registry/permissions.js';
+import { createPermissionClient } from './client.js';
 import {
   audioMock,
   cameraMock,
@@ -9,7 +9,7 @@ import {
   type MockPermissionResponse,
   notificationsMock,
   resetExpoMocks,
-} from './client.testSupport';
+} from './client.testSupport.js';
 
 const IOS_AUTHORIZATION_CASES = [
   [0, true, 'unknown', false, 'iOS notification authorization has not been determined.'],

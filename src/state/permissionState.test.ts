@@ -1,12 +1,12 @@
 import { describe, expect, test } from 'bun:test';
 
-import { Permission } from '../registry/permissions';
+import { Permission } from '../registry/permissions.js';
 import {
   createPermissionState,
   isPermissionStatus,
   normalizePermissionState,
   PERMISSION_STATUSES,
-} from './permissionState';
+} from './permissionState.js';
 
 describe('permission state', () => {
   test('recognizes normalized statuses', () => {

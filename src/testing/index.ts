@@ -1,11 +1,11 @@
-import type { PermissionClient } from '../client/types';
-import type { Permission } from '../registry/permissions';
-import { assertKnownPermission, PERMISSIONS } from '../registry/permissions';
+import type { PermissionClient } from '../client/types.js';
+import type { Permission } from '../registry/permissions.js';
+import { assertKnownPermission, PERMISSIONS } from '../registry/permissions.js';
 import {
   createPermissionState,
   type PermissionState,
   type PermissionStatus,
-} from '../state/permissionState';
+} from '../state/permissionState.js';
 
 /***
  * Seed format accepted by the fake client.

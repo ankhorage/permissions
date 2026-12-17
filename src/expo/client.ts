@@ -1,13 +1,13 @@
-import type { PermissionClient } from '../client/types';
-import { Permission } from '../registry/permissions';
-import { createPermissionState, type PermissionState } from '../state/permissionState';
-import type { ExpoPermissionAdapter } from '../types/expo';
-import { cameraAdapter } from './adapters/camera';
-import { locationAdapter } from './adapters/location';
-import { mediaLibraryAdapter } from './adapters/mediaLibrary';
-import { microphoneAdapter } from './adapters/microphone';
-import { notificationsAdapter } from './adapters/notifications';
-import { EXPO_PERMISSION_SUPPORT } from './manifest';
+import type { PermissionClient } from '../client/types.js';
+import { Permission } from '../registry/permissions.js';
+import { createPermissionState, type PermissionState } from '../state/permissionState.js';
+import type { ExpoPermissionAdapter } from '../types/expo.js';
+import { cameraAdapter } from './adapters/camera.js';
+import { locationAdapter } from './adapters/location.js';
+import { mediaLibraryAdapter } from './adapters/mediaLibrary.js';
+import { microphoneAdapter } from './adapters/microphone.js';
+import { notificationsAdapter } from './adapters/notifications.js';
+import { EXPO_PERMISSION_SUPPORT } from './manifest.js';
 
 const OPEN_SETTINGS_ERROR_MESSAGE = 'Unable to open application settings.';
 

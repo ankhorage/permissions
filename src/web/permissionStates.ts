@@ -1,9 +1,9 @@
-import type { Permission } from '../registry/permissions';
+import type { Permission } from '../registry/permissions.js';
 import {
   createPermissionState,
   type PermissionState,
   type PermissionStatus,
-} from '../state/permissionState';
+} from '../state/permissionState.js';
 
 export type BrowserPermissionState = 'granted' | 'denied' | 'prompt';
 export type NotificationPermissionState = 'default' | 'denied' | 'granted';

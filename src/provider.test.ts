@@ -1,8 +1,8 @@
 import { describe, expect, test } from 'bun:test';
 
-import packageJson from '../package.json';
-import provider from './ankh.provider';
-import { CAPABILITIES } from './capabilities/index';
+import packageJson from '../package.json' with { type: 'json' };
+import provider from './ankh.provider.js';
+import { CAPABILITIES } from './capabilities/index.js';
 
 describe('provider', () => {
   test('declares permission command metadata', () => {
