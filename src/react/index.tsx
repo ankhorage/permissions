@@ -9,18 +9,18 @@ import {
   useState,
 } from 'react';
 
-import type { PermissionClient } from '../client/types';
+import type { PermissionClient } from '../client/types.js';
 import {
   createPermissionManager,
   type PermissionManager,
-} from '../manager/createPermissionManager';
-import type { Permission } from '../registry/permissions';
+} from '../manager/createPermissionManager.js';
+import type { Permission } from '../registry/permissions.js';
 import {
   createPermissionState,
   normalizePermissionState,
   type PermissionState,
   type PermissionStatus,
-} from '../state/permissionState';
+} from '../state/permissionState.js';
 
 const PermissionsContext = createContext<PermissionManager | undefined>(undefined);
 

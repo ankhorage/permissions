@@ -1,3 +1,3 @@
-import { createPermissionClient } from './client';
+import { createPermissionClient } from './client.js';
 
 export { createPermissionClient };

@@ -1,7 +1,7 @@
 import { expect, test } from 'bun:test';
 
-import { Permission } from '../registry/permissions';
-import { createWebPermissionClient, type WebPermissionClientOptions } from './index';
+import { Permission } from '../registry/permissions.js';
+import { createWebPermissionClient, type WebPermissionClientOptions } from './index.js';
 
 test('returns unavailable for unsupported web permissions', async () => {
   const client = createWebPermissionClient({ global: {} });

@@ -1,5 +1,5 @@
-import type { Permission } from '../registry/permissions';
-import type { PermissionState } from '../state/permissionState';
+import type { Permission } from '../registry/permissions.js';
+import type { PermissionState } from '../state/permissionState.js';
 
 /***
  * Adapter-neutral contract for checking and requesting permissions.

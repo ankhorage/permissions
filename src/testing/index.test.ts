@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 
-import { Permission, PERMISSIONS } from '../registry/permissions';
-import { createFakePermissionClient } from './index';
+import { Permission, PERMISSIONS } from '../registry/permissions.js';
+import { createFakePermissionClient } from './index.js';
 
 describe('createFakePermissionClient', () => {
   test('defaults every permission to unknown', async () => {

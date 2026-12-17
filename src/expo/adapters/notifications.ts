@@ -1,11 +1,11 @@
-import type { Permission } from '../../registry/permissions';
-import { createPermissionState, type PermissionState } from '../../state/permissionState';
-import type { ExpoPermissionAdapter } from '../../types/expo';
+import type { Permission } from '../../registry/permissions.js';
+import { createPermissionState, type PermissionState } from '../../state/permissionState.js';
+import type { ExpoPermissionAdapter } from '../../types/expo.js';
 import {
   createExpoPermissionState,
   createExpoUnavailableState,
   type ExpoPermissionResponse,
-} from './permissionResponse';
+} from './permissionResponse.js';
 
 interface ExpoNotificationPermissionResponse extends ExpoPermissionResponse {
   readonly ios?: {

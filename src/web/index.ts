@@ -1,6 +1,6 @@
-import type { PermissionClient } from '../client/types';
-import { assertKnownPermission, Permission } from '../registry/permissions';
-import { createPermissionState, type PermissionState } from '../state/permissionState';
+import type { PermissionClient } from '../client/types.js';
+import { assertKnownPermission, Permission } from '../registry/permissions.js';
+import { createPermissionState, type PermissionState } from '../state/permissionState.js';
 import {
   type BrowserPermissionState,
   formatErrorName,
@@ -9,7 +9,7 @@ import {
   stateFromMediaError,
   stateFromNotificationPermission,
   unavailable,
-} from './permissionStates';
+} from './permissionStates.js';
 
 type BrowserPermissionName = 'camera' | 'microphone' | 'geolocation' | 'notifications';
 interface BrowserPermissionStatus {

@@ -1,16 +1,17 @@
 import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 import { expect, test } from 'bun:test';
 
-import { Permission, PERMISSIONS } from '../registry/permissions';
-import { EXPO_PERMISSION_CLIENT_REQUIRED_PACKAGES, EXPO_PERMISSION_SUPPORT } from './manifest';
+import { Permission, PERMISSIONS } from '../registry/permissions.js';
+import { EXPO_PERMISSION_CLIENT_REQUIRED_PACKAGES, EXPO_PERMISSION_SUPPORT } from './manifest.js';
 
 test('defines metadata for every known permission', () => {
   expect(Object.keys(EXPO_PERMISSION_SUPPORT).sort()).toEqual([...PERMISSIONS].sort());
 });
 
 test('stays metadata-only and does not import Expo runtime modules', () => {
-  const source = readFileSync(new URL('./manifest.ts', import.meta.url), 'utf8');
+  const source = readFileSync(join(import.meta.dir, 'manifest.ts'), 'utf8');
 
   expect(source).not.toContain("from 'expo-");
   expect(source).not.toContain('await import(');

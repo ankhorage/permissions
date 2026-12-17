@@ -1,7 +1,7 @@
 import { isCapability } from '@ankhorage/capability';
 import { describe, expect, test } from 'bun:test';
 
-import { CAPABILITIES } from './index';
+import { CAPABILITIES } from './index.js';
 
 describe('CAPABILITIES', () => {
   test('publishes canonical executable action targets', () => {

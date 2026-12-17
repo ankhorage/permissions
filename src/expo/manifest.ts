@@ -1,4 +1,4 @@
-import { Permission } from '../registry/permissions';
+import { Permission } from '../registry/permissions.js';
 
 export type PermissionSupport =
   'supported' | 'notRequired' | 'limited' | 'notImplemented' | 'unsupported';

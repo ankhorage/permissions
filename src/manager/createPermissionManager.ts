@@ -1,6 +1,6 @@
-import type { PermissionClient } from '../client/types';
-import { assertKnownPermission, type Permission } from '../registry/permissions';
-import { normalizePermissionState, type PermissionState } from '../state/permissionState';
+import type { PermissionClient } from '../client/types.js';
+import { assertKnownPermission, type Permission } from '../registry/permissions.js';
+import { normalizePermissionState, type PermissionState } from '../state/permissionState.js';
 
 /***
  * Public facade for checking and requesting normalized permission state.

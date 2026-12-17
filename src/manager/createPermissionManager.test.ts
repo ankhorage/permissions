@@ -1,8 +1,8 @@
 import { expect, test } from 'bun:test';
 
-import { Permission } from '../registry/permissions';
-import { createFakePermissionClient } from '../testing/index';
-import { createPermissionManager } from './createPermissionManager';
+import { Permission } from '../registry/permissions.js';
+import { createFakePermissionClient } from '../testing/index.js';
+import { createPermissionManager } from './createPermissionManager.js';
 
 test('normalizes getStatus results', async () => {
   const manager = createPermissionManager(

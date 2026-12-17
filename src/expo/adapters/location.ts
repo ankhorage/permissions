@@ -1,7 +1,7 @@
-import { Permission } from '../../registry/permissions';
-import type { PermissionState } from '../../state/permissionState';
-import type { ExpoPermissionAdapter } from '../../types/expo';
-import { createExpoPermissionState, createExpoUnavailableState } from './permissionResponse';
+import { Permission } from '../../registry/permissions.js';
+import type { PermissionState } from '../../state/permissionState.js';
+import type { ExpoPermissionAdapter } from '../../types/expo.js';
+import { createExpoPermissionState, createExpoUnavailableState } from './permissionResponse.js';
 
 export const locationAdapter: ExpoPermissionAdapter = {
   async getStatus(permission: Permission): Promise<PermissionState> {
