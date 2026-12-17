@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.3.36",
+      "value": "v0.3.37",
       "color": "cb3837"
     },
     {
@@ -3340,6 +3340,12 @@
         "fromSymbol": "src/expo/manifest.test.ts",
         "toSymbol": "readFileSync",
         "callExpression": "readFileSync",
+        "sourcePath": "src/expo/manifest.test.ts"
+      },
+      {
+        "fromSymbol": "src/expo/manifest.test.ts",
+        "toSymbol": "join",
+        "callExpression": "join",
         "sourcePath": "src/expo/manifest.test.ts"
       },
       {
