@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 
 import packageJson from '../../package.json' with { type: 'json' };
+
 import {
   getPermissionDefinition,
   isPermission,
@@ -20,6 +21,7 @@ describe('permission registry', () => {
       Permission.LocationBackground,
       Permission.Notifications,
       Permission.Clipboard,
+      Permission.Biometrics,
     ]);
   });
 
@@ -44,6 +46,7 @@ describe('permission registry', () => {
 
   test('validates permission strings', () => {
     expect(isPermission('camera')).toBe(true);
+    expect(isPermission('biometrics')).toBe(true);
     expect(isPermission('not-a-permission')).toBe(false);
   });
 });

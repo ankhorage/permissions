@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { expect, test } from 'bun:test';
 
 import { Permission, PERMISSIONS } from '../registry/permissions.js';
+
 import { EXPO_PERMISSION_CLIENT_REQUIRED_PACKAGES, EXPO_PERMISSION_SUPPORT } from './manifest.js';
 
 test('defines metadata for every known permission', () => {
@@ -52,6 +53,14 @@ test('treats clipboard as a not-required permission without runtime package requ
     support: 'notRequired',
     requiredPackages: [],
     configHints: [],
+  });
+});
+
+test('declares biometrics as manifest-only without an independently requestable Expo adapter', () => {
+  expect(EXPO_PERMISSION_SUPPORT[Permission.Biometrics]).toEqual({
+    support: 'manifestOnly',
+    requiredPackages: ['expo-local-authentication'],
+    configHints: ['faceIDPermission', 'biometricAndroidPermissions'],
   });
 });
 

@@ -1,6 +1,7 @@
 import { Permission } from '../../registry/permissions.js';
 import type { PermissionState } from '../../state/permissionState.js';
 import type { ExpoPermissionAdapter } from '../../types/expo.js';
+
 import { createExpoPermissionState, createExpoUnavailableState } from './permissionResponse.js';
 
 export const locationAdapter: ExpoPermissionAdapter = {

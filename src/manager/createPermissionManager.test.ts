@@ -2,6 +2,7 @@ import { expect, test } from 'bun:test';
 
 import { Permission } from '../registry/permissions.js';
 import { createFakePermissionClient } from '../testing/index.js';
+
 import { createPermissionManager } from './createPermissionManager.js';
 
 test('normalizes getStatus results', async () => {

@@ -1,17 +1,21 @@
 import { expect, test } from 'bun:test';
 
 import { Permission } from '../registry/permissions.js';
+
 import { createWebPermissionClient, type WebPermissionClientOptions } from './index.js';
 
 test('returns unavailable for unsupported web permissions', async () => {
   const client = createWebPermissionClient({ global: {} });
 
-  const state = await client.getStatus(Permission.MediaLibrary);
+  for (const permission of [Permission.MediaLibrary, Permission.Biometrics]) {
+    const state = await client.getStatus(permission);
 
-  expect(state).toMatchObject({
-    status: 'unavailable',
-    canAskAgain: false,
-  });
+    expect(state).toMatchObject({
+      permission,
+      status: 'unavailable',
+      canAskAgain: false,
+    });
+  }
 });
 
 test('reads notification permission structurally', async () => {
@@ -107,11 +111,11 @@ test('returns blocked for media in insecure contexts', async () => {
 
 test('requests geolocation without a 1ms timeout', async () => {
   let requestedOptions:
+    | undefined
     | {
         readonly maximumAge?: number;
         readonly timeout?: number;
-      }
-    | undefined;
+      };
   const client = createWebPermissionClient({
     global: {
       navigator: {

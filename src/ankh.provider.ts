@@ -3,6 +3,7 @@ import type { Capability } from '@ankhorage/contracts/capability';
 import type { AnkhCommandDescriptor } from '@ankhorage/contracts/cli';
 
 import packageJson from '../package.json' with { type: 'json' };
+
 import { CAPABILITIES } from './capabilities/index.js';
 import { PERMISSIONS } from './registry/permissions.js';
 

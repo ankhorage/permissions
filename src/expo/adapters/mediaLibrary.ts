@@ -2,6 +2,7 @@ import type { Permission } from '../../registry/permissions.js';
 import { Permission as KnownPermission } from '../../registry/permissions.js';
 import { createPermissionState, type PermissionState } from '../../state/permissionState.js';
 import type { ExpoPermissionAdapter } from '../../types/expo.js';
+
 import {
   createExpoPermissionState,
   createExpoUnavailableState,

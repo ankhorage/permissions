@@ -1,6 +1,7 @@
 import type { PermissionClient } from '../client/types.js';
 import { assertKnownPermission, Permission } from '../registry/permissions.js';
 import { createPermissionState, type PermissionState } from '../state/permissionState.js';
+
 import {
   type BrowserPermissionState,
   formatErrorName,
@@ -11,7 +12,7 @@ import {
   unavailable,
 } from './permissionStates.js';
 
-type BrowserPermissionName = 'camera' | 'microphone' | 'geolocation' | 'notifications';
+type BrowserPermissionName = 'camera' | 'geolocation' | 'microphone' | 'notifications';
 interface BrowserPermissionStatus {
   readonly state: BrowserPermissionState;
 }
@@ -47,14 +48,14 @@ interface GeolocationLike {
 }
 
 interface NavigatorLike {
-  readonly permissions?: BrowserPermissions;
-  readonly mediaDevices?: MediaDevicesLike;
   readonly geolocation?: GeolocationLike;
+  readonly mediaDevices?: MediaDevicesLike;
+  readonly permissions?: BrowserPermissions;
 }
 
 interface NotificationLike {
   readonly permission: NotificationPermissionState;
-  requestPermission(): Promise<NotificationPermissionState> | NotificationPermissionState;
+  requestPermission(): NotificationPermissionState | Promise<NotificationPermissionState>;
 }
 
 interface WebGlobalLike {

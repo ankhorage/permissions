@@ -45,13 +45,13 @@ export interface UsePermissionOptions {
  * Result returned by `usePermission`.
  */
 export interface PermissionHookResult {
+  readonly granted: boolean;
   readonly permission: Permission;
+  readonly state: PermissionState;
   readonly status: PermissionStatus;
   readonly canAskAgain?: boolean;
-  readonly granted: boolean;
-  readonly requestedAt?: Date;
   readonly reason?: string;
-  readonly state: PermissionState;
+  readonly requestedAt?: Date;
   readonly refresh: () => Promise<PermissionState>;
   readonly request: () => Promise<PermissionState>;
   readonly openSettings?: () => Promise<void>;

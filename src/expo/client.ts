@@ -2,6 +2,7 @@ import type { PermissionClient } from '../client/types.js';
 import { Permission } from '../registry/permissions.js';
 import { createPermissionState, type PermissionState } from '../state/permissionState.js';
 import type { ExpoPermissionAdapter } from '../types/expo.js';
+
 import { cameraAdapter } from './adapters/camera.js';
 import { locationAdapter } from './adapters/location.js';
 import { mediaLibraryAdapter } from './adapters/mediaLibrary.js';
@@ -39,7 +40,11 @@ export function createPermissionClient(): PermissionClient {
   return {
     async getStatus(permission: Permission): Promise<PermissionState> {
       const metadata = getPermissionSupport(permission);
-      if (metadata.support === 'unsupported' || metadata.support === 'notImplemented') {
+      if (
+        metadata.support === 'unsupported' ||
+        metadata.support === 'notImplemented' ||
+        metadata.support === 'manifestOnly'
+      ) {
         return createUnavailableSupportState(permission);
       }
 
@@ -57,7 +62,11 @@ export function createPermissionClient(): PermissionClient {
 
     async request(permission: Permission): Promise<PermissionState> {
       const metadata = getPermissionSupport(permission);
-      if (metadata.support === 'unsupported' || metadata.support === 'notImplemented') {
+      if (
+        metadata.support === 'unsupported' ||
+        metadata.support === 'notImplemented' ||
+        metadata.support === 'manifestOnly'
+      ) {
         return createUnavailableSupportState(permission);
       }
 
@@ -95,7 +104,10 @@ function createUnavailableSupportState(permission: Permission): PermissionState 
   return createPermissionState({
     permission,
     status: 'unavailable',
-    reason: `Permission ${permission} is not implemented or supported on Expo.`,
+    reason:
+      permission === Permission.Biometrics
+        ? 'Biometrics is manifest-only and cannot be checked or requested through PermissionClient.'
+        : `Permission ${permission} is not implemented or supported on Expo.`,
   });
 }
 

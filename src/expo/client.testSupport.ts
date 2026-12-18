@@ -2,13 +2,13 @@ import { mock } from 'bun:test';
 
 export interface MockPermissionResponse {
   readonly status: string;
-  readonly canAskAgain?: boolean;
   readonly accessPrivileges?: 'all' | 'limited' | 'none';
+  readonly canAskAgain?: boolean;
   readonly ios?: { readonly status?: number };
 }
 
-type CameraMockMode = 'topLevel' | 'cameraNamespace' | 'missingExports';
-type AudioMockMode = 'topLevel' | 'audioModule' | 'missingExports';
+type CameraMockMode = 'cameraNamespace' | 'missingExports' | 'topLevel';
+type AudioMockMode = 'audioModule' | 'missingExports' | 'topLevel';
 
 export function permissionResponse(status: string, canAskAgain = true): MockPermissionResponse {
   return { status, canAskAgain };

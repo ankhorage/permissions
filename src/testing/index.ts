@@ -33,6 +33,7 @@ export interface FakePermissionClientOptions {
  * Test client that stores permission states in memory.
  */
 export interface FakePermissionClient extends PermissionClient {
+  getSnapshot(): readonly PermissionState[];
   setState(state: FakePermissionStateSeed): void;
   setStatus(
     permission: Permission,
@@ -42,13 +43,12 @@ export interface FakePermissionClient extends PermissionClient {
       readonly reason?: string;
     },
   ): void;
-  getSnapshot(): readonly PermissionState[];
 }
 
 interface FakePermissionContext {
-  readonly now: () => Date;
   readonly requestStates: Map<Permission, PermissionState>;
   readonly states: Map<Permission, PermissionState>;
+  readonly now: () => Date;
 }
 
 /***

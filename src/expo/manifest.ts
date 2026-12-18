@@ -1,12 +1,12 @@
 import { Permission } from '../registry/permissions.js';
 
 export type PermissionSupport =
-  'supported' | 'notRequired' | 'limited' | 'notImplemented' | 'unsupported';
+  'limited' | 'manifestOnly' | 'notImplemented' | 'notRequired' | 'supported' | 'unsupported';
 
 export interface ExpoPermissionMetadata {
-  readonly support: PermissionSupport;
-  readonly requiredPackages: readonly string[];
   readonly configHints: readonly string[];
+  readonly requiredPackages: readonly string[];
+  readonly support: PermissionSupport;
 }
 
 /***
@@ -55,5 +55,10 @@ export const EXPO_PERMISSION_SUPPORT: Readonly<Record<Permission, ExpoPermission
     support: 'notRequired',
     requiredPackages: [],
     configHints: [],
+  },
+  [Permission.Biometrics]: {
+    support: 'manifestOnly',
+    requiredPackages: ['expo-local-authentication'],
+    configHints: ['faceIDPermission', 'biometricAndroidPermissions'],
   },
 };

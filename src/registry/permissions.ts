@@ -15,21 +15,22 @@ export enum Permission {
   LocationBackground = 'locationBackground',
   Notifications = 'notifications',
   Clipboard = 'clipboard',
+  Biometrics = 'biometrics',
 }
 
 /***
  * Broad environment categories where a permission can be meaningful.
  */
-export type PermissionEnvironment = 'web' | 'native' | 'test';
+export type PermissionEnvironment = 'native' | 'test' | 'web';
 
 /***
  * Describes a known permission without coupling the registry to a platform SDK.
  */
 export interface PermissionDefinition {
-  readonly permission: Permission;
-  readonly label: string;
   readonly description: string;
   readonly environments: readonly PermissionEnvironment[];
+  readonly label: string;
+  readonly permission: Permission;
 }
 
 /***
@@ -44,6 +45,7 @@ export const PERMISSIONS = [
   Permission.LocationBackground,
   Permission.Notifications,
   Permission.Clipboard,
+  Permission.Biometrics,
 ] as const;
 
 const PERMISSION_SET = new Set<string>(PERMISSIONS);
@@ -99,6 +101,12 @@ export const PERMISSION_REGISTRY: Readonly<Record<Permission, PermissionDefiniti
     label: 'Clipboard',
     description: 'Read or write access to clipboard contents.',
     environments: ['web', 'native', 'test'],
+  },
+  [Permission.Biometrics]: {
+    permission: Permission.Biometrics,
+    label: 'Biometrics',
+    description: 'Native biometric system-use declaration for device authentication flows.',
+    environments: ['native', 'test'],
   },
 };
 
