@@ -495,7 +495,7 @@ Implementations provide permission state and permission requests for a runtime e
               <article class="item" id="symbol-createpermissionclient" data-search="createPermissionClient  function src/expo/client.ts Creates a permission client backed by Expo SDK modules.&#10;&#10;Denials that Expo cannot request again are normalized to `blocked`. Limited&#10;media-library access and provisional or ephemeral iOS notification access&#10;are normalized to usable `limited` states, where `granted` remains true.&#10;The client requires `expo-linking` for settings recovery and rejects with a&#10;stable error when the operating-system settings page cannot be opened.&#10;&#10;Expo modules are loaded only when a client operation uses them. The package&#10;root and Expo manifest metadata remain free of native module imports. PermissionClient () =&gt; PermissionClient">
     <h4>createPermissionClient</h4>
     
-    <p class="muted">function • <code>src/expo/client.ts:38:1</code></p>
+    <p class="muted">function • <code>src/expo/client.ts:39:1</code></p>
     <p>Creates a permission client backed by Expo SDK modules.
 
 Denials that Expo cannot request again are normalized to `blocked`. Limited
@@ -890,7 +890,7 @@ import browser, Expo, or React Native permission APIs.</p>
               <article class="item" id="symbol-assertknownpermission" data-search="assertKnownPermission  function src/registry/permissions.ts Throws for programmer errors where an invalid permission reaches runtime. Permission (permission: string) =&gt; Permission">
     <h4>assertKnownPermission</h4>
     
-    <p class="muted">function • <code>src/registry/permissions.ts:115:1</code></p>
+    <p class="muted">function • <code>src/registry/permissions.ts:123:1</code></p>
     <p>Throws for programmer errors where an invalid permission reaches runtime.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -915,7 +915,7 @@ import browser, Expo, or React Native permission APIs.</p>
   </article><article class="item" id="symbol-getpermissiondefinition" data-search="getPermissionDefinition  function src/registry/permissions.ts Reads registry metadata for a known permission. Permission PermissionDefinition (permission: Permission) =&gt; PermissionDefinition">
     <h4>getPermissionDefinition</h4>
     
-    <p class="muted">function • <code>src/registry/permissions.ts:126:1</code></p>
+    <p class="muted">function • <code>src/registry/permissions.ts:134:1</code></p>
     <p>Reads registry metadata for a known permission.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -940,7 +940,7 @@ import browser, Expo, or React Native permission APIs.</p>
   </article><article class="item" id="symbol-ispermission" data-search="isPermission  function src/registry/permissions.ts Returns true when a string is a registered permission identifier. (value: string) =&gt; boolean">
     <h4>isPermission</h4>
     
-    <p class="muted">function • <code>src/registry/permissions.ts:108:1</code></p>
+    <p class="muted">function • <code>src/registry/permissions.ts:116:1</code></p>
     <p>Returns true when a string is a registered permission identifier.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -979,7 +979,7 @@ environment can actually check or request.</p>
   </article><article class="item" id="symbol-permission-registry" data-search="PERMISSION_REGISTRY  value src/registry/permissions.ts Metadata for known permissions.">
     <h4>PERMISSION_REGISTRY</h4>
     
-    <p class="muted">value • <code>src/registry/permissions.ts:54:14</code></p>
+    <p class="muted">value • <code>src/registry/permissions.ts:56:14</code></p>
     <p>Metadata for known permissions.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -989,7 +989,7 @@ environment can actually check or request.</p>
   </article><article class="item" id="symbol-permissiondefinition" data-search="PermissionDefinition  type src/registry/permissions.ts Describes a known permission without coupling the registry to a platform SDK. Permission PermissionEnvironment">
     <h4>PermissionDefinition</h4>
     
-    <p class="muted">type • <code>src/registry/permissions.ts:28:1</code></p>
+    <p class="muted">type • <code>src/registry/permissions.ts:29:1</code></p>
     <p>Describes a known permission without coupling the registry to a platform SDK.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1028,7 +1028,7 @@ environment can actually check or request.</p>
   </article><article class="item" id="symbol-permissionenvironment" data-search="PermissionEnvironment  unknown src/registry/permissions.ts Broad environment categories where a permission can be meaningful.">
     <h4>PermissionEnvironment</h4>
     
-    <p class="muted">unknown • <code>src/registry/permissions.ts:23:1</code></p>
+    <p class="muted">unknown • <code>src/registry/permissions.ts:24:1</code></p>
     <p>Broad environment categories where a permission can be meaningful.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1038,7 +1038,7 @@ environment can actually check or request.</p>
   </article><article class="item" id="symbol-permissions" data-search="PERMISSIONS  value src/registry/permissions.ts Stable ordered list of known permissions.">
     <h4>PERMISSIONS</h4>
     
-    <p class="muted">value • <code>src/registry/permissions.ts:38:14</code></p>
+    <p class="muted">value • <code>src/registry/permissions.ts:39:14</code></p>
     <p>Stable ordered list of known permissions.</p>
     
     <p><strong>Export paths:</strong> <code>src/index.ts</code></p>
@@ -1344,7 +1344,7 @@ prompts, simulators, or network access.</p>
               <article class="item" id="symbol-createwebpermissionclient" data-search="createWebPermissionClient  function src/web/index.ts Creates a browser permission client using guarded structural globals.&#10;&#10;Unsupported web APIs resolve to `status: &#39;unavailable&#39;`. The adapter does not&#10;import DOM types and does not assume it is running in a browser. PermissionClient WebPermissionClientOptions (options?: WebPermissionClientOptions) =&gt; PermissionClient">
     <h4>createWebPermissionClient</h4>
     
-    <p class="muted">function • <code>src/web/index.ts:80:1</code></p>
+    <p class="muted">function • <code>src/web/index.ts:81:1</code></p>
     <p>Creates a browser permission client using guarded structural globals.
 
 Unsupported web APIs resolve to `status: &#39;unavailable&#39;`. The adapter does not
@@ -1372,7 +1372,7 @@ import DOM types and does not assume it is running in a browser.</p>
   </article><article class="item" id="symbol-webpermissionclientoptions" data-search="WebPermissionClientOptions  type src/web/index.ts Options for the browser permission adapter.">
     <h4>WebPermissionClientOptions</h4>
     
-    <p class="muted">type • <code>src/web/index.ts:69:1</code></p>
+    <p class="muted">type • <code>src/web/index.ts:70:1</code></p>
     <p>Options for the browser permission adapter.</p>
     
     <p><strong>Export paths:</strong> <code>src/web/index.ts</code></p>
@@ -2534,7 +2534,7 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/adapters/camera.ts</h2>
       <article class="item" data-search="resolveCameraPermissionMethod src/expo/adapters/camera.ts ">
     <h3>resolveCameraPermissionMethod</h3>
-    <p class="muted"><code>src/expo/adapters/camera.ts:41:1</code></p>
+    <p class="muted"><code>src/expo/adapters/camera.ts:42:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2543,11 +2543,11 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/adapters/mediaLibrary.ts</h2>
       <article class="item" data-search="createMediaLibraryPermissionState src/expo/adapters/mediaLibrary.ts ">
     <h3>createMediaLibraryPermissionState</h3>
-    <p class="muted"><code>src/expo/adapters/mediaLibrary.ts:39:1</code></p>
+    <p class="muted"><code>src/expo/adapters/mediaLibrary.ts:40:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="isWriteOnlyPermission src/expo/adapters/mediaLibrary.ts ">
     <h3>isWriteOnlyPermission</h3>
-    <p class="muted"><code>src/expo/adapters/mediaLibrary.ts:55:1</code></p>
+    <p class="muted"><code>src/expo/adapters/mediaLibrary.ts:56:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2556,7 +2556,7 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/adapters/microphone.ts</h2>
       <article class="item" data-search="resolveAudioPermissionMethod src/expo/adapters/microphone.ts ">
     <h3>resolveAudioPermissionMethod</h3>
-    <p class="muted"><code>src/expo/adapters/microphone.ts:41:1</code></p>
+    <p class="muted"><code>src/expo/adapters/microphone.ts:42:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2565,11 +2565,11 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/adapters/notifications.ts</h2>
       <article class="item" data-search="createNotificationPermissionState src/expo/adapters/notifications.ts ">
     <h3>createNotificationPermissionState</h3>
-    <p class="muted"><code>src/expo/adapters/notifications.ts:40:1</code></p>
+    <p class="muted"><code>src/expo/adapters/notifications.ts:41:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="createNotificationState src/expo/adapters/notifications.ts ">
     <h3>createNotificationState</h3>
-    <p class="muted"><code>src/expo/adapters/notifications.ts:80:1</code></p>
+    <p class="muted"><code>src/expo/adapters/notifications.ts:81:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2611,7 +2611,7 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/client.notifications.test.ts</h2>
       <article class="item" data-search="captureOpenSettingsErrorAsync src/expo/client.notifications.test.ts ">
     <h3>captureOpenSettingsErrorAsync</h3>
-    <p class="muted"><code>src/expo/client.notifications.test.ts:96:1</code></p>
+    <p class="muted"><code>src/expo/client.notifications.test.ts:97:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2637,7 +2637,7 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/expo/client.ts</h2>
       <article class="item" data-search="createPermissionClient src/expo/client.ts Creates a permission client backed by Expo SDK modules.&#10;&#10;Denials that Expo cannot request again are normalized to `blocked`. Limited&#10;media-library access and provisional or ephemeral iOS notification access&#10;are normalized to usable `limited` states, where `granted` remains true.&#10;The client requires `expo-linking` for settings recovery and rejects with a&#10;stable error when the operating-system settings page cannot be opened.&#10;&#10;Expo modules are loaded only when a client operation uses them. The package&#10;root and Expo manifest metadata remain free of native module imports.">
     <h3>createPermissionClient</h3>
-    <p class="muted"><code>src/expo/client.ts:38:1</code></p>
+    <p class="muted"><code>src/expo/client.ts:39:1</code></p>
     <p>Creates a permission client backed by Expo SDK modules.
 
 Denials that Expo cannot request again are normalized to `blocked`. Limited
@@ -2650,15 +2650,15 @@ Expo modules are loaded only when a client operation uses them. The package
 root and Expo manifest metadata remain free of native module imports.</p>
 </article><article class="item" data-search="getPermissionSupport src/expo/client.ts ">
     <h3>getPermissionSupport</h3>
-    <p class="muted"><code>src/expo/client.ts:90:1</code></p>
+    <p class="muted"><code>src/expo/client.ts:99:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="createUnavailableSupportState src/expo/client.ts ">
     <h3>createUnavailableSupportState</h3>
-    <p class="muted"><code>src/expo/client.ts:94:1</code></p>
+    <p class="muted"><code>src/expo/client.ts:103:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="createNotRequiredState src/expo/client.ts ">
     <h3>createNotRequiredState</h3>
-    <p class="muted"><code>src/expo/client.ts:102:1</code></p>
+    <p class="muted"><code>src/expo/client.ts:114:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>
@@ -2703,15 +2703,15 @@ import browser, Expo, or React Native permission APIs.</p>
       <h2>src/registry/permissions.ts</h2>
       <article class="item" data-search="isPermission src/registry/permissions.ts Returns true when a string is a registered permission identifier.">
     <h3>isPermission</h3>
-    <p class="muted"><code>src/registry/permissions.ts:108:1</code></p>
+    <p class="muted"><code>src/registry/permissions.ts:116:1</code></p>
     <p>Returns true when a string is a registered permission identifier.</p>
 </article><article class="item" data-search="assertKnownPermission src/registry/permissions.ts Throws for programmer errors where an invalid permission reaches runtime.">
     <h3>assertKnownPermission</h3>
-    <p class="muted"><code>src/registry/permissions.ts:115:1</code></p>
+    <p class="muted"><code>src/registry/permissions.ts:123:1</code></p>
     <p>Throws for programmer errors where an invalid permission reaches runtime.</p>
 </article><article class="item" data-search="getPermissionDefinition src/registry/permissions.ts Reads registry metadata for a known permission.">
     <h3>getPermissionDefinition</h3>
-    <p class="muted"><code>src/registry/permissions.ts:126:1</code></p>
+    <p class="muted"><code>src/registry/permissions.ts:134:1</code></p>
     <p>Reads registry metadata for a known permission.</p>
 </article>
     </section>
@@ -2767,42 +2767,42 @@ prompts, simulators, or network access.</p>
       <h2>src/web/index.ts</h2>
       <article class="item" data-search="createWebPermissionClient src/web/index.ts Creates a browser permission client using guarded structural globals.&#10;&#10;Unsupported web APIs resolve to `status: &#39;unavailable&#39;`. The adapter does not&#10;import DOM types and does not assume it is running in a browser.">
     <h3>createWebPermissionClient</h3>
-    <p class="muted"><code>src/web/index.ts:80:1</code></p>
+    <p class="muted"><code>src/web/index.ts:81:1</code></p>
     <p>Creates a browser permission client using guarded structural globals.
 
 Unsupported web APIs resolve to `status: &#39;unavailable&#39;`. The adapter does not
 import DOM types and does not assume it is running in a browser.</p>
 </article><article class="item" data-search="getDefaultGlobal src/web/index.ts ">
     <h3>getDefaultGlobal</h3>
-    <p class="muted"><code>src/web/index.ts:133:1</code></p>
+    <p class="muted"><code>src/web/index.ts:134:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="getNotificationStatus src/web/index.ts ">
     <h3>getNotificationStatus</h3>
-    <p class="muted"><code>src/web/index.ts:137:1</code></p>
+    <p class="muted"><code>src/web/index.ts:138:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="requestNotifications src/web/index.ts ">
     <h3>requestNotifications</h3>
-    <p class="muted"><code>src/web/index.ts:145:1</code></p>
+    <p class="muted"><code>src/web/index.ts:146:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="getPermissionApiStatus src/web/index.ts ">
     <h3>getPermissionApiStatus</h3>
-    <p class="muted"><code>src/web/index.ts:165:1</code></p>
+    <p class="muted"><code>src/web/index.ts:166:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="getMediaStatus src/web/index.ts ">
     <h3>getMediaStatus</h3>
-    <p class="muted"><code>src/web/index.ts:184:1</code></p>
+    <p class="muted"><code>src/web/index.ts:185:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="getMediaAvailability src/web/index.ts ">
     <h3>getMediaAvailability</h3>
-    <p class="muted"><code>src/web/index.ts:202:1</code></p>
+    <p class="muted"><code>src/web/index.ts:203:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="requestGeolocation src/web/index.ts ">
     <h3>requestGeolocation</h3>
-    <p class="muted"><code>src/web/index.ts:223:1</code></p>
+    <p class="muted"><code>src/web/index.ts:224:1</code></p>
     <p class="empty">No description available.</p>
 </article><article class="item" data-search="requestMedia src/web/index.ts ">
     <h3>requestMedia</h3>
-    <p class="muted"><code>src/web/index.ts:267:1</code></p>
+    <p class="muted"><code>src/web/index.ts:268:1</code></p>
     <p class="empty">No description available.</p>
 </article>
     </section>

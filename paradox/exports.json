@@ -10,7 +10,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 115,
+      "line": 123,
       "column": 1
     },
     "exportPaths": [
@@ -88,7 +88,7 @@
     "modulePath": "src/expo/client.ts",
     "sourceLocation": {
       "filePath": "src/expo/client.ts",
-      "line": 38,
+      "line": 39,
       "column": 1
     },
     "exportPaths": [
@@ -196,7 +196,7 @@
     "modulePath": "src/web/index.ts",
     "sourceLocation": {
       "filePath": "src/web/index.ts",
-      "line": 80,
+      "line": 81,
       "column": 1
     },
     "exportPaths": [
@@ -473,7 +473,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 126,
+      "line": 134,
       "column": 1
     },
     "exportPaths": [
@@ -512,7 +512,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 108,
+      "line": 116,
       "column": 1
     },
     "exportPaths": [
@@ -651,7 +651,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 54,
+      "line": 56,
       "column": 14
     },
     "exportPaths": [
@@ -742,7 +742,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 28,
+      "line": 29,
       "column": 1
     },
     "exportPaths": [
@@ -796,7 +796,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 23,
+      "line": 24,
       "column": 1
     },
     "exportPaths": [
@@ -963,7 +963,7 @@
     "modulePath": "src/registry/permissions.ts",
     "sourceLocation": {
       "filePath": "src/registry/permissions.ts",
-      "line": 38,
+      "line": 39,
       "column": 14
     },
     "exportPaths": [
@@ -1325,7 +1325,7 @@
     "modulePath": "src/web/index.ts",
     "sourceLocation": {
       "filePath": "src/web/index.ts",
-      "line": 69,
+      "line": 70,
       "column": 1
     },
     "exportPaths": [

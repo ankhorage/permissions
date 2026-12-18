@@ -1,5 +1,11 @@
 # @ankhorage/permissions
 
+## 0.4.0
+
+### Minor Changes
+
+- 20fe5f4: Register manifest-only biometric permission metadata for Expo native manifests.
+
 ## 0.3.37
 
 ### Patch Changes

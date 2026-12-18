@@ -3,7 +3,7 @@
 
 # PERMISSIONS
 
-![license: MIT](././paradox/badges/license.svg) ![npm: v0.3.37](././paradox/badges/npm.svg) ![runtime: bun](././paradox/badges/runtime.svg) ![typescript: strict](././paradox/badges/typescript.svg) ![eslint: checked](././paradox/badges/eslint.svg) ![prettier: checked](././paradox/badges/prettier.svg) ![build: checked](././paradox/badges/build.svg) ![tests: configured](././paradox/badges/tests.svg) ![paradox: canonical](././paradox/badges/docs.svg)
+![license: MIT](././paradox/badges/license.svg) ![npm: v0.4.0](././paradox/badges/npm.svg) ![runtime: bun](././paradox/badges/runtime.svg) ![typescript: strict](././paradox/badges/typescript.svg) ![eslint: checked](././paradox/badges/eslint.svg) ![prettier: checked](././paradox/badges/prettier.svg) ![build: checked](././paradox/badges/build.svg) ![tests: configured](././paradox/badges/tests.svg) ![paradox: canonical](././paradox/badges/docs.svg)
 
 Provides a platform-neutral permission registry and request/check helpers for Expo, React Native, React Native Web, and test environments.
 
@@ -88,7 +88,7 @@ Expo modules are loaded only when a client operation uses them. The package
 root and Expo manifest metadata remain free of native module imports.
 
 Module: `src/expo/client.ts`
-Source: `src/expo/client.ts:38:1`
+Source: `src/expo/client.ts:39:1`
 Related symbols: `PermissionClient`
 
 </details>
@@ -124,7 +124,7 @@ Unsupported web APIs resolve to `status: 'unavailable'`. The adapter does not
 import DOM types and does not assume it is running in a browser.
 
 Module: `src/web/index.ts`
-Source: `src/web/index.ts:80:1`
+Source: `src/web/index.ts:81:1`
 Related symbols: `PermissionClient`, `WebPermissionClientOptions`
 
 </details>

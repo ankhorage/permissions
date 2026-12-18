@@ -18,7 +18,7 @@
     {
       "id": "npm",
       "label": "npm",
-      "value": "v0.3.37",
+      "value": "v0.4.0",
       "color": "cb3837"
     },
     {
@@ -563,7 +563,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 115,
+        "line": 123,
         "column": 1
       },
       "exportPaths": [
@@ -641,7 +641,7 @@
       "modulePath": "src/expo/client.ts",
       "sourceLocation": {
         "filePath": "src/expo/client.ts",
-        "line": 38,
+        "line": 39,
         "column": 1
       },
       "exportPaths": [
@@ -749,7 +749,7 @@
       "modulePath": "src/web/index.ts",
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 80,
+        "line": 81,
         "column": 1
       },
       "exportPaths": [
@@ -1026,7 +1026,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 126,
+        "line": 134,
         "column": 1
       },
       "exportPaths": [
@@ -1065,7 +1065,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 108,
+        "line": 116,
         "column": 1
       },
       "exportPaths": [
@@ -1204,7 +1204,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 54,
+        "line": 56,
         "column": 14
       },
       "exportPaths": [
@@ -1295,7 +1295,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 28,
+        "line": 29,
         "column": 1
       },
       "exportPaths": [
@@ -1349,7 +1349,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 23,
+        "line": 24,
         "column": 1
       },
       "exportPaths": [
@@ -1516,7 +1516,7 @@
       "modulePath": "src/registry/permissions.ts",
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 38,
+        "line": 39,
         "column": 14
       },
       "exportPaths": [
@@ -1878,7 +1878,7 @@
       "modulePath": "src/web/index.ts",
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 69,
+        "line": 70,
         "column": 1
       },
       "exportPaths": [
@@ -1945,7 +1945,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/camera.ts",
-        "line": 41,
+        "line": 42,
         "column": 1
       }
     },
@@ -1956,7 +1956,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/mediaLibrary.ts",
-        "line": 39,
+        "line": 40,
         "column": 1
       }
     },
@@ -1967,7 +1967,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/mediaLibrary.ts",
-        "line": 55,
+        "line": 56,
         "column": 1
       }
     },
@@ -1978,7 +1978,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/microphone.ts",
-        "line": 41,
+        "line": 42,
         "column": 1
       }
     },
@@ -1989,7 +1989,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/notifications.ts",
-        "line": 40,
+        "line": 41,
         "column": 1
       }
     },
@@ -2000,7 +2000,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/adapters/notifications.ts",
-        "line": 80,
+        "line": 81,
         "column": 1
       }
     },
@@ -2088,7 +2088,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/client.notifications.test.ts",
-        "line": 96,
+        "line": 97,
         "column": 1
       }
     },
@@ -2132,7 +2132,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/client.ts",
-        "line": 38,
+        "line": 39,
         "column": 1
       }
     },
@@ -2143,7 +2143,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/client.ts",
-        "line": 90,
+        "line": 99,
         "column": 1
       }
     },
@@ -2154,7 +2154,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/client.ts",
-        "line": 94,
+        "line": 103,
         "column": 1
       }
     },
@@ -2165,7 +2165,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/expo/client.ts",
-        "line": 102,
+        "line": 114,
         "column": 1
       }
     },
@@ -2231,7 +2231,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 108,
+        "line": 116,
         "column": 1
       }
     },
@@ -2242,7 +2242,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 115,
+        "line": 123,
         "column": 1
       }
     },
@@ -2253,7 +2253,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/registry/permissions.ts",
-        "line": 126,
+        "line": 134,
         "column": 1
       }
     },
@@ -2352,7 +2352,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 80,
+        "line": 81,
         "column": 1
       }
     },
@@ -2363,7 +2363,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 133,
+        "line": 134,
         "column": 1
       }
     },
@@ -2374,7 +2374,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 137,
+        "line": 138,
         "column": 1
       }
     },
@@ -2385,7 +2385,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 145,
+        "line": 146,
         "column": 1
       }
     },
@@ -2396,7 +2396,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 165,
+        "line": 166,
         "column": 1
       }
     },
@@ -2407,7 +2407,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 184,
+        "line": 185,
         "column": 1
       }
     },
@@ -2418,7 +2418,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 202,
+        "line": 203,
         "column": 1
       }
     },
@@ -2429,7 +2429,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 223,
+        "line": 224,
         "column": 1
       }
     },
@@ -2440,7 +2440,7 @@
       "security": [],
       "sourceLocation": {
         "filePath": "src/web/index.ts",
-        "line": 267,
+        "line": 268,
         "column": 1
       }
     },

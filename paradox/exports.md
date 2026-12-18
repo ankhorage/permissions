@@ -4,7 +4,7 @@
 
 Kind: `function`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:115:1`
+Source: `src/registry/permissions.ts:123:1`
 
 Throws for programmer errors where an invalid permission reaches runtime.
 
@@ -35,7 +35,7 @@ prompts, simulators, or network access.
 
 Kind: `function`
 Module: `src/expo/client.ts`
-Source: `src/expo/client.ts:38:1`
+Source: `src/expo/client.ts:39:1`
 
 Creates a permission client backed by Expo SDK modules.
 
@@ -90,7 +90,7 @@ Limited access is usable partial authorization, so both `granted` and
 
 Kind: `function`
 Module: `src/web/index.ts`
-Source: `src/web/index.ts:80:1`
+Source: `src/web/index.ts:81:1`
 
 Creates a browser permission client using guarded structural globals.
 
@@ -180,7 +180,7 @@ Seed format accepted by the fake client.
 
 Kind: `function`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:126:1`
+Source: `src/registry/permissions.ts:134:1`
 
 Reads registry metadata for a known permission.
 
@@ -194,7 +194,7 @@ Reads registry metadata for a known permission.
 
 Kind: `function`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:108:1`
+Source: `src/registry/permissions.ts:116:1`
 
 Returns true when a string is a registered permission identifier.
 
@@ -249,7 +249,7 @@ environment can actually check or request.
 
 Kind: `value`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:54:14`
+Source: `src/registry/permissions.ts:56:14`
 
 Metadata for known permissions.
 
@@ -283,7 +283,7 @@ Implementations provide permission state and permission requests for a runtime e
 
 Kind: `type`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:28:1`
+Source: `src/registry/permissions.ts:29:1`
 
 Describes a known permission without coupling the registry to a platform SDK.
 
@@ -300,7 +300,7 @@ Describes a known permission without coupling the registry to a platform SDK.
 
 Kind: `unknown`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:23:1`
+Source: `src/registry/permissions.ts:24:1`
 
 Broad environment categories where a permission can be meaningful.
 
@@ -347,7 +347,7 @@ Public facade for checking and requesting normalized permission state.
 
 Kind: `value`
 Module: `src/registry/permissions.ts`
-Source: `src/registry/permissions.ts:38:14`
+Source: `src/registry/permissions.ts:39:14`
 
 Stable ordered list of known permissions.
 
@@ -483,7 +483,7 @@ Reads the current permission manager from context.
 
 Kind: `type`
 Module: `src/web/index.ts`
-Source: `src/web/index.ts:69:1`
+Source: `src/web/index.ts:70:1`
 
 Options for the browser permission adapter.
 
