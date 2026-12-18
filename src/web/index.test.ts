@@ -6,12 +6,15 @@ import { createWebPermissionClient, type WebPermissionClientOptions } from './in
 test('returns unavailable for unsupported web permissions', async () => {
   const client = createWebPermissionClient({ global: {} });
 
-  const state = await client.getStatus(Permission.MediaLibrary);
+  for (const permission of [Permission.MediaLibrary, Permission.Biometrics]) {
+    const state = await client.getStatus(permission);
 
-  expect(state).toMatchObject({
-    status: 'unavailable',
-    canAskAgain: false,
-  });
+    expect(state).toMatchObject({
+      permission,
+      status: 'unavailable',
+      canAskAgain: false,
+    });
+  }
 });
 
 test('reads notification permission structurally', async () => {

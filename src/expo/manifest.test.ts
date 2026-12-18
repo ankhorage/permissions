@@ -55,6 +55,14 @@ test('treats clipboard as a not-required permission without runtime package requ
   });
 });
 
+test('declares biometrics as manifest-only without an independently requestable Expo adapter', () => {
+  expect(EXPO_PERMISSION_SUPPORT[Permission.Biometrics]).toEqual({
+    support: 'manifestOnly',
+    requiredPackages: ['expo-local-authentication'],
+    configHints: ['faceIDPermission', 'biometricAndroidPermissions'],
+  });
+});
+
 test('keeps MediaLibraryWrite aligned with MediaLibrary metadata', () => {
   expect(EXPO_PERMISSION_SUPPORT[Permission.MediaLibraryWrite]).toEqual({
     support: 'supported',

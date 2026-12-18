@@ -16,7 +16,9 @@ beforeEach(resetExpoMocks);
 
 test('Expo client covers getStatus and request for every known permission', async () => {
   const client = createPermissionClient();
-  for (const permission of PERMISSIONS) {
+  for (const permission of PERMISSIONS.filter(
+    (permission) => permission !== Permission.Biometrics,
+  )) {
     const statusState = await client.getStatus(permission);
     const requestState = await client.request(permission);
     expect(statusState).toMatchObject({ permission, status: 'granted', granted: true });
@@ -26,6 +28,23 @@ test('Expo client covers getStatus and request for every known permission', asyn
   expect(mediaLibraryMock.requestCalls).toEqual([false, true]);
   expect(locationMock.getCalls).toEqual(['foreground', 'background']);
   expect(locationMock.requestCalls).toEqual(['foreground', 'background']);
+});
+
+test('Expo client does not prompt for manifest-only biometrics', async () => {
+  const client = createPermissionClient();
+
+  for (const state of [
+    await client.getStatus(Permission.Biometrics),
+    await client.request(Permission.Biometrics),
+  ]) {
+    expect(state).toMatchObject({
+      permission: Permission.Biometrics,
+      status: 'unavailable',
+      granted: false,
+      reason:
+        'Biometrics is manifest-only and cannot be checked or requested through PermissionClient.',
+    });
+  }
 });
 
 test('Expo client treats clipboard as not requiring a native module', async () => {

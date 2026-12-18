@@ -15,6 +15,7 @@ export enum Permission {
   LocationBackground = 'locationBackground',
   Notifications = 'notifications',
   Clipboard = 'clipboard',
+  Biometrics = 'biometrics',
 }
 
 /***
@@ -44,6 +45,7 @@ export const PERMISSIONS = [
   Permission.LocationBackground,
   Permission.Notifications,
   Permission.Clipboard,
+  Permission.Biometrics,
 ] as const;
 
 const PERMISSION_SET = new Set<string>(PERMISSIONS);
@@ -99,6 +101,12 @@ export const PERMISSION_REGISTRY: Readonly<Record<Permission, PermissionDefiniti
     label: 'Clipboard',
     description: 'Read or write access to clipboard contents.',
     environments: ['web', 'native', 'test'],
+  },
+  [Permission.Biometrics]: {
+    permission: Permission.Biometrics,
+    label: 'Biometrics',
+    description: 'Native biometric system-use declaration for device authentication flows.',
+    environments: ['native', 'test'],
   },
 };
 
