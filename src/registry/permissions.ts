@@ -21,16 +21,16 @@ export enum Permission {
 /***
  * Broad environment categories where a permission can be meaningful.
  */
-export type PermissionEnvironment = 'web' | 'native' | 'test';
+export type PermissionEnvironment = 'native' | 'test' | 'web';
 
 /***
  * Describes a known permission without coupling the registry to a platform SDK.
  */
 export interface PermissionDefinition {
-  readonly permission: Permission;
-  readonly label: string;
   readonly description: string;
   readonly environments: readonly PermissionEnvironment[];
+  readonly label: string;
+  readonly permission: Permission;
 }
 
 /***

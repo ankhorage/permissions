@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 
 import packageJson from '../package.json' with { type: 'json' };
+
 import provider from './ankh.provider.js';
 import { CAPABILITIES } from './capabilities/index.js';
 

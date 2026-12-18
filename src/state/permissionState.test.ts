@@ -1,6 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 
 import { Permission } from '../registry/permissions.js';
+
 import {
   createPermissionState,
   isPermissionStatus,

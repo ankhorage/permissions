@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { expect, test } from 'bun:test';
 
 import { Permission, PERMISSIONS } from '../registry/permissions.js';
+
 import { EXPO_PERMISSION_CLIENT_REQUIRED_PACKAGES, EXPO_PERMISSION_SUPPORT } from './manifest.js';
 
 test('defines metadata for every known permission', () => {

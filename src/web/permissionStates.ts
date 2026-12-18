@@ -5,7 +5,7 @@ import {
   type PermissionStatus,
 } from '../state/permissionState.js';
 
-export type BrowserPermissionState = 'granted' | 'denied' | 'prompt';
+export type BrowserPermissionState = 'denied' | 'granted' | 'prompt';
 export type NotificationPermissionState = 'default' | 'denied' | 'granted';
 
 export function stateFromMediaError(permission: Permission, error: unknown): PermissionState {

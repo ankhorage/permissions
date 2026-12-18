@@ -2,6 +2,7 @@ import type { PermissionClient } from '../client/types.js';
 import { Permission } from '../registry/permissions.js';
 import { createPermissionState, type PermissionState } from '../state/permissionState.js';
 import type { ExpoPermissionAdapter } from '../types/expo.js';
+
 import { cameraAdapter } from './adapters/camera.js';
 import { locationAdapter } from './adapters/location.js';
 import { mediaLibraryAdapter } from './adapters/mediaLibrary.js';

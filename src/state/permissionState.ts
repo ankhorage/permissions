@@ -7,7 +7,7 @@ import type { Permission } from '../registry/permissions.js';
  * but user denial should be represented as a permission state.
  */
 export type PermissionStatus =
-  'unknown' | 'granted' | 'denied' | 'blocked' | 'limited' | 'unavailable';
+  'blocked' | 'denied' | 'granted' | 'limited' | 'unavailable' | 'unknown';
 
 /***
  * Stable ordered list of normalized statuses.
@@ -27,20 +27,20 @@ const PERMISSION_STATUS_SET = new Set<string>(PERMISSION_STATUSES);
  * Normalized result returned by permission clients and managers.
  */
 export interface PermissionState {
+  readonly granted: boolean;
   readonly permission: Permission;
   readonly status: PermissionStatus;
   readonly canAskAgain?: boolean;
-  readonly granted: boolean;
-  readonly requestedAt?: Date;
   readonly reason?: string;
+  readonly requestedAt?: Date;
 }
 
 export interface CreatePermissionStateInput {
   readonly permission: Permission;
   readonly status: PermissionStatus;
   readonly canAskAgain?: boolean;
-  readonly requestedAt?: Date;
   readonly reason?: string;
+  readonly requestedAt?: Date;
 }
 
 /***

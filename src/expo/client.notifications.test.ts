@@ -1,6 +1,7 @@
 import { beforeEach, expect, test } from 'bun:test';
 
 import { Permission } from '../registry/permissions.js';
+
 import { createPermissionClient } from './client.js';
 import {
   audioMock,

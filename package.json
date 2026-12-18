@@ -1,20 +1,7 @@
 {
   "name": "@ankhorage/permissions",
-  "type": "module",
   "version": "0.3.37",
   "description": "Cross-platform permission registry and runtime helpers for Expo, React Native, and React Native Web apps, with unified request/check APIs for camera, media, location, notifications, microphone, and other web/native capabilities.",
-  "homepage": "https://github.com/ankhorage/permissions#readme",
-  "bugs": {
-    "url": "https://github.com/ankhorage/permissions/issues"
-  },
-  "license": "MIT",
-  "main": "./dist/index.js",
-  "sideEffects": false,
-  "types": "./dist/index.d.ts",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ankhorage/permissions.git"
-  },
   "keywords": [
     "ankhorage",
     "camera",
@@ -34,87 +21,23 @@
     "typescript",
     "web"
   ],
-  "dependencies": {
-    "@ankhorage/ankh": "^0.13.7",
-    "@ankhorage/contracts": "^29.14.0"
+  "license": "MIT",
+  "homepage": "https://github.com/ankhorage/permissions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ankhorage/permissions.git"
   },
-  "peerDependencies": {
-    "react": ">=18.2.0 || >=19.0.0"
+  "bugs": {
+    "url": "https://github.com/ankhorage/permissions/issues"
   },
-  "ankh": {
-    "category": "permissions",
-    "provider": "./dist/cli/index.js",
-    "capabilities": [
-      {
-        "id": "permissions.inspect",
-        "owner": "@ankhorage/permissions",
-        "access": [
-          "invoke"
-        ],
-        "binding": {
-          "kind": "action",
-          "bindableAs": [
-            "target"
-          ]
-        },
-        "label": "Inspect permissions",
-        "description": "List known permission identifiers and registry metadata."
-      },
-      {
-        "id": "permissions.check",
-        "owner": "@ankhorage/permissions",
-        "access": [
-          "invoke"
-        ],
-        "binding": {
-          "kind": "action",
-          "bindableAs": [
-            "target"
-          ]
-        },
-        "label": "Check permission",
-        "description": "Check a permission state through a host-provided permission client."
-      },
-      {
-        "id": "permissions.request",
-        "owner": "@ankhorage/permissions",
-        "access": [
-          "invoke"
-        ],
-        "binding": {
-          "kind": "action",
-          "bindableAs": [
-            "target"
-          ]
-        },
-        "label": "Request permission",
-        "description": "Request a permission through a host-provided permission client."
-      },
-      {
-        "id": "permissions.manifest",
-        "owner": "@ankhorage/permissions",
-        "access": [
-          "invoke"
-        ],
-        "binding": {
-          "kind": "action",
-          "bindableAs": [
-            "target"
-          ]
-        },
-        "label": "Inspect permission manifest",
-        "description": "Show native and web manifest metadata required by registered permissions."
-      }
-    ]
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "publishConfig": {
+    "access": "public"
   },
-  "files": [
-    "dist",
-    "src",
-    "package.json",
-    "README.md",
-    "CHANGELOG.md",
-    "LICENSE"
-  ],
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "react-native": "./dist/index.js",
@@ -181,23 +104,101 @@
       "default": "./dist/registry/permissions.js"
     }
   },
-  "publishConfig": {
-    "access": "public"
+  "files": [
+    "dist",
+    "src",
+    "package.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "ankh": {
+    "category": "permissions",
+    "provider": "./dist/cli/index.js",
+    "capabilities": [
+      {
+        "id": "permissions.inspect",
+        "owner": "@ankhorage/permissions",
+        "access": [
+          "invoke"
+        ],
+        "binding": {
+          "kind": "action",
+          "bindableAs": [
+            "target"
+          ]
+        },
+        "label": "Inspect permissions",
+        "description": "List known permission identifiers and registry metadata."
+      },
+      {
+        "id": "permissions.check",
+        "owner": "@ankhorage/permissions",
+        "access": [
+          "invoke"
+        ],
+        "binding": {
+          "kind": "action",
+          "bindableAs": [
+            "target"
+          ]
+        },
+        "label": "Check permission",
+        "description": "Check a permission state through a host-provided permission client."
+      },
+      {
+        "id": "permissions.request",
+        "owner": "@ankhorage/permissions",
+        "access": [
+          "invoke"
+        ],
+        "binding": {
+          "kind": "action",
+          "bindableAs": [
+            "target"
+          ]
+        },
+        "label": "Request permission",
+        "description": "Request a permission through a host-provided permission client."
+      },
+      {
+        "id": "permissions.manifest",
+        "owner": "@ankhorage/permissions",
+        "access": [
+          "invoke"
+        ],
+        "binding": {
+          "kind": "action",
+          "bindableAs": [
+            "target"
+          ]
+        },
+        "label": "Inspect permission manifest",
+        "description": "Show native and web manifest metadata required by registered permissions."
+      }
+    ]
   },
   "scripts": {
     "build": "rm -rf dist tsconfig.tsbuildinfo tsconfig.build.tsbuildinfo && bun x tsc -p tsconfig.build.json",
     "changeset": "ankhorage-changeset",
     "changeset:status": "ankhorage-changeset status --since=origin/main",
     "docs": "paradox",
-    "lint": "ankhorage-eslint . --max-warnings=0",
-    "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
     "format": "ankhorage-prettier --write .",
     "format:check": "ankhorage-prettier --check .",
+    "knip:check": "ankhorage-knip",
+    "lint": "ankhorage-eslint . --max-warnings=0",
+    "lint:fix": "ankhorage-eslint . --fix --max-warnings=0",
     "prepack": "bun run build",
     "test": "bun test src",
     "typecheck": "bun x tsc --noEmit -p tsconfig.json",
-    "version-packages": "ankhorage-changeset version",
-    "knip:check": "ankhorage-knip"
+    "version-packages": "ankhorage-changeset version"
+  },
+  "dependencies": {
+    "@ankhorage/ankh": "^0.13.7",
+    "@ankhorage/contracts": "^29.14.0"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0 || >=19.0.0"
   },
   "devDependencies": {
     "@ankhorage/capability": "^0.2.3",
@@ -208,6 +209,5 @@
     "@types/react": "^19.3.3",
     "react": "^19.3.1",
     "typescript": "^6.0.3"
-  },
-  "packageManager": "bun@1.4.5"
+  }
 }

@@ -4,9 +4,9 @@ export type PermissionSupport =
   'limited' | 'manifestOnly' | 'notImplemented' | 'notRequired' | 'supported' | 'unsupported';
 
 export interface ExpoPermissionMetadata {
-  readonly support: PermissionSupport;
-  readonly requiredPackages: readonly string[];
   readonly configHints: readonly string[];
+  readonly requiredPackages: readonly string[];
+  readonly support: PermissionSupport;
 }
 
 /***

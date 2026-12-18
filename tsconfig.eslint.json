@@ -1,26 +1,27 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
-    "target": "ES2022",
+    "baseUrl": ".",
+    "exactOptionalPropertyTypes": false,
+    "forceConsistentCasingInFileNames": true,
+    "jsx": "react-native",
     "lib": ["ES2022"],
     "module": "ESNext",
     "moduleResolution": "bundler",
-    "jsx": "react-native",
-    "strict": true,
-    "noUncheckedIndexedAccess": true,
-    "exactOptionalPropertyTypes": false,
-    "forceConsistentCasingInFileNames": true,
-    "skipLibCheck": true,
-    "verbatimModuleSyntax": true,
-    "resolveJsonModule": true,
     "noEmit": true,
-    "baseUrl": ".",
+    "noUncheckedIndexedAccess": true,
     "paths": {
       "@ankhorage/permissions": ["./src/index.ts"],
       "@ankhorage/permissions/*": ["./src/*/index.ts"]
     },
-    "types": ["bun", "node"]
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022",
+    "types": ["bun", "node"],
+    "verbatimModuleSyntax": true
   },
+  "exclude": ["dist", "node_modules", "examples/**/node_modules", "examples/**/dist"],
   "include": [
     "src/**/*.ts",
     "src/**/*.tsx",
@@ -28,6 +29,5 @@
     "examples/**/*.ts",
     "examples/**/*.tsx",
     ".prettierrc.js"
-  ],
-  "exclude": ["dist", "node_modules", "examples/**/node_modules", "examples/**/dist"]
+  ]
 }

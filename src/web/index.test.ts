@@ -1,6 +1,7 @@
 import { expect, test } from 'bun:test';
 
 import { Permission } from '../registry/permissions.js';
+
 import { createWebPermissionClient, type WebPermissionClientOptions } from './index.js';
 
 test('returns unavailable for unsupported web permissions', async () => {
@@ -110,11 +111,11 @@ test('returns blocked for media in insecure contexts', async () => {
 
 test('requests geolocation without a 1ms timeout', async () => {
   let requestedOptions:
+    | undefined
     | {
         readonly maximumAge?: number;
         readonly timeout?: number;
-      }
-    | undefined;
+      };
   const client = createWebPermissionClient({
     global: {
       navigator: {
