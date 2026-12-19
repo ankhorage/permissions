@@ -5,3 +5,5 @@ tsconfig.tsbuildinfo
 
 .DS_Store
 .swp
+.eslintcache
+node_modules/.cache/prettier/.prettier-cache
