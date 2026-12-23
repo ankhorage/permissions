@@ -1,5 +1,11 @@
 # @ankhorage/permissions
 
+## 0.4.18
+
+### Patch Changes
+
+- df40c1e: Update dependencies: `@ankhorage/contracts`.
+
 ## 0.4.17
 
 ### Patch Changes
