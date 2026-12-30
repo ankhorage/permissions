@@ -1,5 +1,11 @@
 # @ankhorage/permissions
 
+## 0.4.38
+
+### Patch Changes
+
+- 5b23739: Update dependencies: `@ankhorage/contracts`.
+
 ## 0.4.37
 
 ### Patch Changes
